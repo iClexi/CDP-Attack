@@ -1,3 +1,32 @@
+**English** &nbsp; / &nbsp; [Español](README.es.md)
+
+<h1 align="center">CDP at the access edge</h1>
+
+Which interfaces actually need neighbor discovery? Compare the expected device inventory with the ports where discovery is enabled.
+
+## Verification record
+
+Use this worksheet alongside the original lab in your own isolated network. Keep the switch, VLAN and observation period consistent between measurements.
+
+| Observation | Baseline | After the control | Evidence |
+|---|---|---|---|
+| Port role | | | |
+| Expected neighbor | | | |
+| Last valid entry | | | |
+| Control plane load | | | |
+
+Some desk phones rely on discovery for voice settings. Check that a known phone still registers before approving a change.
+
+[Download the CSV worksheet](docs/observations.csv) · [Cisco](https://www.cisco.com/c/en/us/td/docs/switches/lan/c9000/lyr2-fwd/cdp-lldp-mac-udld/cdp-lldp-mac-udld-configuration-guide/c-configure-cdp.pdf#page=5)
+
+---
+
+[MIT](LICENSE) for original contributions by Michael Robles. Third-party code, brands and assets retain their own terms.
+
+---
+
+<a id="original"></a>
+
 # Ataque DoS mediante CDP
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue)
